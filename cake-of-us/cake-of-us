@@ -1,0 +1,10 @@
+Cake-of-Us/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+└── assets/
+    ├── photos/
+    ├── cake/
+    └── music/
